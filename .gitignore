@@ -1,0 +1,112 @@
+################################
+# macOS
+################################
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Icon files
+Icon?
+
+# Spotlight / Trash
+.Spotlight-V100
+.Trashes
+
+################################
+# Go
+################################
+
+# binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# test binaries
+*.test
+
+# coverage
+*.out
+coverage.out
+
+# build directories
+bin/
+build/
+dist/
+
+# vendor (optional depending on workflow)
+vendor/
+
+################################
+# Python
+################################
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# pip / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# pip logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+################################
+# Streamlit
+################################
+
+.streamlit/
+.streamlit/secrets.toml
+
+################################
+# Jupyter (if ever used)
+################################
+
+.ipynb_checkpoints
+
+################################
+# Editors
+################################
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+################################
+# Logs
+################################
+
+*.log
+logs/
+
+################################
+# Environment variables
+################################
+
+.env
+.env.*
